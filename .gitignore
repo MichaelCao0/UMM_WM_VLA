@@ -8,3 +8,17 @@ output_libero_512/
 LIBERO-master/
 xllmx_data_cache/
 .DS_Store
+# 模型目录
+worldvla/model_256/
+worldvla/model_512/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.pkl
+# 数据目录
+*.h5
+*.hdf5
+*.tfrecord
+*.tfrecords
